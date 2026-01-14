@@ -1,0 +1,10 @@
+export { HomePage } from './HomePage';
+export { LoginPage } from './LoginPage';
+export { RegisterPage } from './RegisterPage';
+export { ProfilePage } from './ProfilePage';
+export { FriendsPage } from './FriendsPage';
+export { MessagesPage } from './MessagesPage';
+export { NotificationsPage } from './NotificationsPage';
+export { GroupsPage } from './GroupsPage';
+export { GroupDetailPage } from './GroupDetailPage';
+export { SearchPage } from './SearchPage';
